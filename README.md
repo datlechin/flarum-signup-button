@@ -8,9 +8,9 @@ A [Flarum](https://flarum.org) extension. Adds a Sign Up button to the index pag
 
 ## Features
 
-- Guests on phones get a Sign Up button above the discussion list. Larger screens already show Sign Up in the header.
-- The button is only shown while sign up is open.
-- For guests, the Start a Discussion button shows a log in icon, as it opens the log in modal.
+- A Sign Up button above the discussion list for guests on phones. Larger screens show Sign Up in the header.
+- The button is hidden when sign up is closed.
+- A log in icon on Start a Discussion for guests.
 
 ## Installation
 
