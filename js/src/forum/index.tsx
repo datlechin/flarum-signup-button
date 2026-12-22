@@ -7,12 +7,14 @@ app.initializers.add('datlechin-signup-button', () => {
   extend(IndexSidebar.prototype, 'items', function (items) {
     if (app.session.user) return;
 
-    items.add(
-      'signupButton',
-      <Button className="Button Button--primary SignUpButton" onclick={() => app.modal.show(() => import('flarum/forum/components/SignUpModal'))}>
-        {app.translator.trans('datlechin-signup-button.forum.index.sign_up_button')}
-      </Button>,
-      100
-    );
+    if (app.forum.attribute('allowSignUp')) {
+      items.add(
+        'signupButton',
+        <Button className="Button Button--primary SignUpButton" onclick={() => app.modal.show(() => import('flarum/forum/components/SignUpModal'))}>
+          {app.translator.trans('datlechin-signup-button.forum.index.sign_up_button')}
+        </Button>,
+        100
+      );
+    }
   });
 });
