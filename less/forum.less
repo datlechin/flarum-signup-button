@@ -1,9 +1,12 @@
 .SignUpButton {
-  width: 100%;
-  @media @phone {
-    margin-top: 10px;
-  }
-  @media (min-width:801px) {
+  .Button--block();
+  margin-top: 10px;
+}
+
+// The header has its own Sign Up link on larger screens. The extra class
+// beats `.Page--vertical .sideNav > ul > li` on the tags page.
+@media @tablet-up {
+  .IndexPage-nav.sideNav .item-signupButton {
     display: none;
   }
 }

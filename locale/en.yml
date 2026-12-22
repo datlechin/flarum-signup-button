@@ -1,5 +1,4 @@
 datlechin-signup-button:
-  admin:
-
   forum:
-    sign_up: Sign Up
+    index:
+      sign_up_button: => core.ref.sign_up
