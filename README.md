@@ -1,6 +1,6 @@
 # Signup Button
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-signup-button.svg)](https://packagist.org/packages/datlechin/flarum-signup-button) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-signup-button.svg)](https://packagist.org/packages/datlechin/flarum-signup-button)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-signup-button.svg)](https://packagist.org/packages/datlechin/flarum-signup-button) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-signup-button.svg)](https://packagist.org/packages/datlechin/flarum-signup-button) [![Sponsor](https://img.shields.io/github/sponsors/datlechin?logo=githubsponsors&label=Sponsor)](https://github.com/sponsors/datlechin)
 
 A [Flarum](https://flarum.org) extension. Adds a Sign Up button to the index page for guests on phones.
 
@@ -26,6 +26,10 @@ composer require datlechin/flarum-signup-button:"*"
 composer update datlechin/flarum-signup-button:"*"
 php flarum cache:clear
 ```
+
+## Sponsors
+
+If this extension is useful to you, you can sponsor the work via [GitHub Sponsors](https://github.com/sponsors/datlechin) or [Buy Me a Coffee](https://buymeacoffee.com/ngoquocdat).
 
 ## Links
 
